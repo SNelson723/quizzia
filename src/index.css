@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-custom-white: #ffffff;
+  --color-bkg: #b9e9d9;
+  --color-content: rgb(30, 41, 59);
+  --color-content: #1e293b;
+  --color-accent1: #f5d0fe;
+  --color-accent2: #99f6e3;
+  --color-themeText: #1e293b;
+  --color-themeBlue: #3b82f6;
+  --color-themeOrange: #f97316;
+  --color-themeGreen: #10b981;
+  --color-themeLiteGreen: rgb(167, 243, 208);
+  --color-themeLiteBlue: rgb(191, 219, 254);
+  --color-themeLiteOrange: rgb(254, 215, 170);
+  --color-themeGold: #d4af37;
+  --color-themeYellow: #ffbe0b;
+  --color-themeBlack: #000000;
+  --color-themePurple: #6a0dad;
+  --color-themeEmerald: #1ecc75;
+  --color-themeSapphire: #0f52ba;
+}
+
+@layer components {
+  .input {
+    @apply bg-custom-white text-content border-2 border-content focus:outline-none
+    flex w-full flex-1 rounded-md py-1.5 px-2 focus:shadow-xl focus:border-themeBlue;
+  }
+
+  .btn-themeBlue {
+    @apply text-custom-white font-semibold py-1.5 px-8 rounded-md bg-themeBlue 
+    hover:bg-blue-200 border-2 border-themeBlue hover:text-black 
+    transition-all duration-300 hover:shadow-md cursor-pointer;
+  }
+  .btn-themeSapphire {
+    @apply text-custom-white font-semibold py-1.5 px-8 rounded-md bg-themeSapphire 
+    hover:bg-sky-400 border-2 border-themeSapphire hover:text-black 
+    transition-all duration-300 hover:shadow-md cursor-pointer;
+  }
+
+  .btn-themeGreen {
+    @apply text-custom-white font-semibold py-1.5 px-8 rounded-md bg-themeGreen 
+    hover:bg-emerald-200 border-2 border-themeGreen hover:text-black 
+    transition-all duration-300 hover:shadow-md cursor-pointer;
+  }
+
+  .btn-themeOrange {
+    @apply text-custom-white font-semibold py-1.5 px-8 rounded-md bg-themeGold 
+    hover:bg-yellow-200 border-2 border-themeGold hover:text-black 
+    transition-all duration-300 hover:shadow-md cursor-pointer;
+  }
+
+  .btn-themePurple {
+    @apply text-custom-white font-semibold py-1.5 px-8 rounded-md bg-themePurple 
+    hover:bg-purple-400 border-2 border-themePurple hover:text-black 
+    transition-all duration-300 hover:shadow-md cursor-pointer;
+  }
+
+  .btn-themeEmerald {
+    @apply text-custom-white font-semibold py-1.5 px-8 rounded-md bg-themeEmerald 
+    hover:bg-emerald-300 border-2 border-themeEmerald hover:text-black 
+    transition-all duration-300 hover:shadow-md cursor-pointer;
+  }
+}
